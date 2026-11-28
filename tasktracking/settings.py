@@ -27,7 +27,7 @@ SECRET_KEY = 'django-insecure-s$!940b3d&)%mhxwy!20bh)j^eu%g%35uf2bj-b+$ds*jxx*=7
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    'task-tracking-ux1b.onrender.com'
+    'task-tracking-ux1b.onrender.com', "*"
 ]
 
 
